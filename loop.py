@@ -1,0 +1,5 @@
+for i in range(1,10):
+    if i<9:
+     print(i,end=",")
+    else:
+      print(i)   
